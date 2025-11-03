@@ -1,0 +1,40 @@
+@model authapp.ViewModels.RegisterViewModel;
+<h2>Register</h2>
+<form asp-action="Register" method="post">
+<div class="mb-3">
+<input class="form-control" asp-for="FirstName" placeholder="Enter Your Firstname"/>
+<span class="text-danger" asp-validation-for="FirstName"></span>
+</div>
+<div class="mb-3">
+<input class="form-control" asp-for="LastName" placeholder="Enter Your LastName"/>
+<span class="text-danger" asp-validation-for="LastName"></span>
+</div>
+<div class="mb-3">
+<input class="form-control" asp-for="Email" placeholder="Enter Your Email"/>
+<span class="text-danger" asp-validation-for="Email"></span>
+</div>
+<div class="mb-3">
+<input class="form-control" asp-for="Password" placeholder="Enter Your Password"/>
+<span class="text-danger" asp-validation-for="Password"></span>
+</div>
+<div class="mb-3">
+        <label>Course</label>
+        <select asp-for="Course" class="form-control">
+            <option>Java</option>
+            <option>TypeScript</option>
+            <option>C#</option>
+            <option>Angular</option>
+            <option>React</option>
+        </select>
+        <span class="text-danger" asp-validation-for="Course"></span>
+    </div>
+    <div class="mb-3">
+        <label>Gender</label><br />
+        <input type="radio" asp-for="Gender" value="Male" /> Male
+        <input type="radio" asp-for="Gender" value="Female" /> Female
+    </div>
+    <div class="mb-3">
+     <button type="submit" class="btn btn-primary w-100">Register</button>
+     <a asp-controller="Account" asp-action="Login">Already have an account...</a>
+     </div>
+</form>

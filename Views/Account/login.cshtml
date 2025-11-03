@@ -1,0 +1,16 @@
+@model authapp.ViewModels.LoginViewModel;
+<h2>Login</h2>
+<form asp-action="Register" method="post">
+<div class="mb-3">
+<input class="form-control" asp-for="Email" placeholder="Enter Your Email"/>
+<span class="text-danger" asp-validation-for="Email"></span>
+</div>
+<div class="mb-3">
+<input class="form-control" asp-for="Password" placeholder="Enter Your Password"/>
+<span class="text-danger" asp-validation-for="Password"></span>
+</div>
+    <div class="mb-3">
+     <button type="submit" class="btn btn-primary w-100">Login</button>
+     <a asp-controller="Account" asp-action="Register">Don't have an account...</a>
+     </div>
+</form>
